@@ -1,0 +1,391 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Iconic Real Estate — DHA Bahawalpur | Authorized Dealer, Reg. No. 246</title>
+<meta name="description" content="Iconic Real Estate, DHA Bahawalpur — Authorized Dealer (Reg. No. 246). Sale and purchase of residential plots, houses, villas and commercial property in DHA Bahawalpur. Construction, development and investment guidance by CEO Muhammad Junaid Khan." />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700;800&family=Inter:wght@400;500;600;700&family=Noto+Nastaliq+Urdu:wght@500;600&display=swap" rel="stylesheet" />
+<style>
+  :root {
+    --green: #0a2e1f;
+    --green-deep: #061f15;
+    --green-mid: #10402b;
+    --gold: #c9a227;
+    --gold-light: #e3c766;
+    --ivory: #f7f3ea;
+    --cream: #fbf8f1;
+    --ink: #1a2420;
+    --muted: #5c6b62;
+    --line: #e4dcc8;
+    --white: #ffffff;
+  }
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Inter', sans-serif; color: var(--ink); background: var(--cream); line-height: 1.6; }
+  h1, h2, h3, .serif { font-family: 'Playfair Display', serif; }
+  a { text-decoration: none; color: inherit; }
+  img { max-width: 100%; display: block; }
+  .wrap { max-width: 1180px; margin: 0 auto; padding: 0 22px; }
+  .urdu { font-family: 'Noto Nastaliq Urdu', serif; }
+
+  /* ---------- top bar ---------- */
+  .topbar { background: var(--green-deep); color: #d8e6dc; font-size: 13px; }
+  .topbar .wrap { display: flex; justify-content: space-between; align-items: center; gap: 14px; padding-top: 8px; padding-bottom: 8px; flex-wrap: wrap; }
+  .topbar a { color: var(--gold-light); font-weight: 600; }
+  .topbar .loc { opacity: .85; }
+
+  /* ---------- nav ---------- */
+  header { background: var(--white); position: sticky; top: 0; z-index: 50; box-shadow: 0 2px 18px rgba(6,31,21,.10); }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px; }
+  .brand { display: flex; align-items: center; gap: 12px; }
+  .brand-mark { width: 46px; height: 46px; border-radius: 10px; background: linear-gradient(135deg, var(--green), var(--green-mid)); color: var(--gold-light); display: flex; align-items: center; justify-content: center; font-family: 'Playfair Display', serif; font-size: 26px; font-weight: 800; border: 1px solid var(--gold); }
+  .brand-name { font-family: 'Playfair Display', serif; font-size: 21px; font-weight: 800; color: var(--green); line-height: 1.15; }
+  .brand-name span { color: var(--gold); }
+  .brand-sub { font-size: 11px; letter-spacing: 2.5px; text-transform: uppercase; color: var(--muted); font-weight: 600; }
+  .nav-links { display: flex; gap: 26px; font-weight: 600; font-size: 14.5px; color: var(--ink); }
+  .nav-links a:hover { color: var(--green-mid); }
+  .nav-cta { background: var(--green); color: #fff; padding: 11px 20px; border-radius: 999px; font-weight: 700; font-size: 14px; border: 1px solid var(--green); }
+  .nav-cta:hover { background: var(--green-mid); }
+  @media (max-width: 820px) { .nav-links { display: none; } }
+
+  /* ---------- hero ---------- */
+  .hero { position: relative; background: linear-gradient(120deg, rgba(6,31,21,.96) 0%, rgba(10,46,31,.88) 55%, rgba(10,46,31,.55) 100%), url('https://images.unsplash.com/photo-1512917774080-9991f1c4c750?w=1600&q=80') center/cover no-repeat, var(--green-deep); color: #fff; overflow: hidden; }
+  .hero .wrap { padding-top: 84px; padding-bottom: 90px; position: relative; }
+  .hero-eyebrow { display: inline-flex; align-items: center; gap: 8px; background: rgba(201,162,39,.16); border: 1px solid rgba(201,162,39,.55); color: var(--gold-light); padding: 7px 14px; border-radius: 999px; font-size: 12.5px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; }
+  .hero h1 { font-size: clamp(38px, 6vw, 64px); line-height: 1.08; font-weight: 800; margin: 22px 0 16px; max-width: 680px; }
+  .hero h1 em { color: var(--gold-light); font-style: normal; }
+  .hero p.lede { font-size: 18px; color: #d9e7dc; max-width: 580px; }
+  .hero .urdu-line { font-size: 22px; color: var(--gold-light); margin-top: 18px; line-height: 2; }
+  .hero-ctas { display: flex; gap: 14px; margin-top: 30px; flex-wrap: wrap; }
+  .btn { display: inline-flex; align-items: center; gap: 9px; padding: 14px 26px; border-radius: 999px; font-weight: 700; font-size: 15.5px; }
+  .btn-gold { background: linear-gradient(135deg, var(--gold), #b8912a); color: #1d1a05; box-shadow: 0 8px 24px rgba(201,162,39,.35); }
+  .btn-gold:hover { filter: brightness(1.07); }
+  .btn-ghost { border: 1.5px solid rgba(255,255,255,.65); color: #fff; }
+  .btn-ghost:hover { background: rgba(255,255,255,.10); }
+  .hero-stats { display: flex; gap: 34px; margin-top: 44px; flex-wrap: wrap; }
+  .hero-stats .stat b { font-family: 'Playfair Display', serif; font-size: 28px; color: var(--gold-light); display: block; line-height: 1.1; }
+  .hero-stats .stat span { font-size: 13px; color: #c3d4c7; }
+
+  /* ---------- section basics ---------- */
+  section { padding: 74px 0; }
+  .kicker { color: var(--gold); font-weight: 700; letter-spacing: 2.5px; text-transform: uppercase; font-size: 12.5px; }
+  .sec-title { font-size: clamp(28px, 4vw, 40px); font-weight: 800; color: var(--green); line-height: 1.2; margin: 10px 0 12px; }
+  .sec-sub { color: var(--muted); max-width: 640px; font-size: 16.5px; }
+  .center { text-align: center; }
+  .center .sec-sub { margin: 0 auto; }
+  .reveal { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
+  .reveal.visible { opacity: 1; transform: none; }
+
+  /* ---------- services ---------- */
+  .services { background: var(--white); }
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 40px; }
+  @media (max-width: 900px) { .grid-3 { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 600px) { .grid-3 { grid-template-columns: 1fr; } }
+  .svc { border: 1px solid var(--line); border-radius: 18px; padding: 28px 24px; background: var(--cream); transition: transform .25s ease, box-shadow .25s ease, border-color .25s ease; }
+  .svc:hover { transform: translateY(-5px); box-shadow: 0 18px 40px rgba(6,31,21,.12); border-color: var(--gold); background: #fff; }
+  .svc .icon { width: 54px; height: 54px; border-radius: 14px; background: var(--green); color: var(--gold-light); display: flex; align-items: center; justify-content: center; font-size: 26px; margin-bottom: 16px; }
+  .svc h3 { font-size: 21px; color: var(--green); margin-bottom: 8px; }
+  .svc p { color: var(--muted); font-size: 15px; }
+
+  /* ---------- featured ---------- */
+  .featured { background: var(--ivory); }
+  .feat-card { display: grid; grid-template-columns: 1.15fr 1fr; margin-top: 40px; background: #fff; border-radius: 22px; overflow: hidden; box-shadow: 0 24px 60px rgba(6,31,21,.14); border: 1px solid var(--line); }
+  @media (max-width: 820px) { .feat-card { grid-template-columns: 1fr; } }
+  .feat-img { min-height: 340px; background: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=1200&q=80') center/cover no-repeat, var(--green); position: relative; }
+  .feat-img.villa { background-image: url('https://images.unsplash.com/photo-1600585154340-be6161a56a0c?w=1200&q=80'); }
+  .feat-tag { position: absolute; top: 18px; left: 18px; background: var(--gold); color: #1d1a05; font-weight: 800; font-size: 12.5px; letter-spacing: 1px; padding: 7px 13px; border-radius: 999px; text-transform: uppercase; }
+  .feat-body { padding: 34px 32px; }
+  .feat-body h3 { font-size: 27px; color: var(--green); line-height: 1.25; }
+  .feat-price { font-family: 'Playfair Display', serif; font-size: 34px; font-weight: 800; color: var(--gold); margin: 12px 0 6px; }
+  .feat-body p { color: var(--muted); font-size: 15.5px; }
+  .feat-facts { display: flex; gap: 10px; flex-wrap: wrap; margin: 18px 0 22px; }
+  .feat-facts span { background: var(--ivory); border: 1px solid var(--line); border-radius: 999px; padding: 7px 13px; font-size: 13px; font-weight: 600; color: var(--green); }
+  .feat-card + .feat-card { margin-top: 26px; }
+  .mini-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 26px; }
+  @media (max-width: 820px) { .mini-cards { grid-template-columns: 1fr; } }
+  .mini { background: #fff; border: 1px solid var(--line); border-radius: 18px; overflow: hidden; transition: transform .25s ease, box-shadow .25s ease; }
+  .mini:hover { transform: translateY(-4px); box-shadow: 0 16px 36px rgba(6,31,21,.12); }
+  .mini .thumb { height: 168px; background-size: cover; background-position: center; background-color: var(--green); }
+  .mini .thumb.plots { background-image: url('https://images.unsplash.com/photo-1500382017468-9049fed747ef?w=900&q=80'); }
+  .mini .thumb.houses { background-image: url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?w=900&q=80'); }
+  .mini .thumb.commercial { background-image: url('https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=900&q=80'); }
+  .mini .body { padding: 20px; }
+  .mini h3 { font-size: 19px; color: var(--green); }
+  .mini p { color: var(--muted); font-size: 14.5px; margin: 6px 0 12px; }
+  .mini .price { font-weight: 800; color: var(--gold); font-size: 15px; }
+
+  /* ---------- DHA at a glance ---------- */
+  .dha { background: var(--white); }
+  .dha-grid { display: grid; grid-template-columns: 1.1fr 1fr; gap: 34px; margin-top: 40px; align-items: start; }
+  @media (max-width: 820px) { .dha-grid { grid-template-columns: 1fr; } }
+  .dha-copy p { color: var(--muted); font-size: 16px; margin-bottom: 14px; }
+  .dha-facts { display: flex; flex-direction: column; gap: 12px; margin-top: 20px; }
+  .dha-facts .fact { display: flex; gap: 12px; align-items: flex-start; background: var(--cream); border: 1px solid var(--line); border-radius: 14px; padding: 14px 16px; }
+  .dha-facts .fact b { color: var(--green); }
+  .dha-facts .fact span { color: var(--muted); font-size: 14.5px; }
+  .dha-facts .fact .tick { color: var(--gold); font-size: 18px; line-height: 1.4; }
+  .size-table { width: 100%; border-collapse: collapse; background: var(--cream); border: 1px solid var(--line); border-radius: 16px; overflow: hidden; font-size: 15px; }
+  .size-table th { background: var(--green); color: #fff; text-align: left; padding: 13px 16px; font-family: 'Playfair Display', serif; font-size: 16px; }
+  .size-table td { padding: 12px 16px; border-top: 1px solid var(--line); color: var(--ink); }
+  .size-table td:first-child { font-weight: 700; color: var(--green); }
+  .size-note { margin-top: 12px; color: var(--muted); font-size: 13.5px; }
+
+  /* ---------- why ---------- */
+  .why { background: var(--green); color: #e8f0e9; }
+  .why .sec-title { color: #fff; }
+  .why .sec-sub { color: #c3d4c7; }
+  .why-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: 22px; margin-top: 40px; }
+  @media (max-width: 900px) { .why-grid { grid-template-columns: repeat(2, 1fr); } }
+  @media (max-width: 560px) { .why-grid { grid-template-columns: 1fr; } }
+  .why-item { border: 1px solid rgba(255,255,255,.16); border-radius: 18px; padding: 26px 22px; background: rgba(255,255,255,.05); }
+  .why-item .num { font-family: 'Playfair Display', serif; font-size: 15px; color: var(--gold-light); font-weight: 700; letter-spacing: 1px; }
+  .why-item h3 { color: #fff; font-size: 20px; margin: 10px 0 8px; }
+  .why-item p { color: #c3d4c7; font-size: 14.5px; }
+
+  /* ---------- process ---------- */
+  .steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; margin-top: 40px; counter-reset: step; }
+  @media (max-width: 820px) { .steps { grid-template-columns: 1fr; } }
+  .step { position: relative; background: #fff; border: 1px solid var(--line); border-radius: 18px; padding: 30px 24px; }
+  .step .step-no { width: 46px; height: 46px; border-radius: 50%; background: var(--gold); color: #1d1a05; font-family: 'Playfair Display', serif; font-weight: 800; font-size: 20px; display: flex; align-items: center; justify-content: center; margin-bottom: 14px; }
+  .step h3 { font-size: 20px; color: var(--green); margin-bottom: 6px; }
+  .step p { color: var(--muted); font-size: 15px; }
+
+  /* ---------- contact ---------- */
+  .contact { background: var(--ivory); }
+  .contact-card { margin-top: 40px; background: var(--green-deep); color: #fff; border-radius: 24px; padding: 44px 40px; display: grid; grid-template-columns: 1.2fr 1fr; gap: 30px; align-items: center; }
+  @media (max-width: 820px) { .contact-card { grid-template-columns: 1fr; padding: 34px 26px; } }
+  .contact-card h2 { font-size: clamp(26px, 3.5vw, 36px); line-height: 1.25; }
+  .contact-card h2 em { color: var(--gold-light); font-style: normal; }
+  .contact-card p { color: #c3d4c7; margin-top: 12px; }
+  .contact-actions { display: flex; flex-direction: column; gap: 12px; }
+  .contact-actions .btn { justify-content: center; }
+  .contact-line { text-align: center; margin-top: 18px; color: var(--muted); font-size: 14.5px; }
+  .contact-line b { color: var(--green); }
+
+  footer { background: var(--green-deep); color: #9db8a6; padding: 34px 0; font-size: 14px; }
+  footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center; }
+  footer b { color: #fff; font-family: 'Playfair Display', serif; font-size: 17px; }
+  .wa-float { position: fixed; right: 20px; bottom: 20px; z-index: 60; width: 58px; height: 58px; border-radius: 50%; background: #25d366; display: flex; align-items: center; justify-content: center; box-shadow: 0 10px 28px rgba(0,0,0,.28); }
+  .wa-float svg { width: 30px; height: 30px; fill: #fff; }
+</style>
+</head>
+<body>
+
+<div class="topbar">
+  <div class="wrap">
+    <span>📍 Office No. 36, Ehsan Commercial Center, Yazman Road, Bahawalpur</span>
+    <span>Call / WhatsApp: <a href="tel:+923023556611">0302-3556611</a></span>
+  </div>
+</div>
+
+<header>
+  <div class="wrap nav">
+    <a class="brand" href="#">
+      <span class="brand-mark">I</span>
+      <span>
+        <span class="brand-name">Iconic <span>Real Estate</span></span><br />
+        <span class="brand-sub">DHA Bahawalpur &bull; Reg. No. 246</span>
+      </span>
+    </a>
+    <nav class="nav-links">
+      <a href="#properties">Properties</a>
+      <a href="#services">Services</a>
+      <a href="#dha">DHA Bahawalpur</a>
+      <a href="#why">Why Iconic</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="nav-cta" href="https://wa.me/923023556611?text=Assalam-o-Alaikum%2C%20I%20want%20to%20know%20about%20a%20property%20in%20DHA%20Bahawalpur." target="_blank" rel="noopener">WhatsApp Us</a>
+  </div>
+</header>
+
+<section class="hero">
+  <div class="wrap">
+    <span class="hero-eyebrow">✦ Authorized Dealer &bull; DHA Bahawalpur &bull; Reg. No. 246</span>
+    <h1>Own Your Dream Property in <em>DHA Bahawalpur</em></h1>
+    <p class="lede">Plots, houses, villas and commercial property in South Punjab&rsquo;s most trusted housing community &mdash; with an authorized dealer you can rely on, from first visit to final registry.</p>
+    <p class="urdu-line">ڈی ایچ اے بہاولپور میں آپ کا اپنا گھر، آپ کی اپنی سرمایہ کاری</p>
+    <div class="hero-ctas">
+      <a class="btn btn-gold" href="https://wa.me/923023556611?text=Assalam-o-Alaikum%2C%20I%20want%20to%20know%20about%20a%20property%20in%20DHA%20Bahawalpur." target="_blank" rel="noopener">💬 WhatsApp 0302-3556611</a>
+      <a class="btn btn-ghost" href="tel:+923023556611">📞 Call Now</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><b>10</b><span>DHA Sectors Covered</span></div>
+      <div class="stat"><b>246</b><span>Authorized Dealer Reg. No.</span></div>
+      <div class="stat"><b>100%</b><span>Verified, Transparent Deals</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="services" id="services">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="kicker">What We Do</span>
+      <h2 class="sec-title">Complete DHA Property Services, Under One Roof</h2>
+      <p class="sec-sub">From your first visit to the final registry &mdash; one trusted advisor handles everything, so your deal is safe from start to finish.</p>
+    </div>
+    <div class="grid-3">
+      <div class="svc reveal"><div class="icon">📐</div><h3>Residential Plots</h3><p>5, 8 and 10 Marla, 1 and 2 Kanal residential plots across DHA Bahawalpur &mdash; possession and non-possession, with clear files.</p></div>
+      <div class="svc reveal"><div class="icon">🏠</div><h3>Houses &amp; Villas</h3><p>Ready houses and luxury villas in DHA Bahawalpur &mdash; including Defence Gardenia, with prices starting from Rs 21M.</p></div>
+      <div class="svc reveal"><div class="icon">🏪</div><h3>Commercial Property</h3><p>Commercial plots and shops in prime DHA locations &mdash; ideal for your business or a high-yield investment.</p></div>
+      <div class="svc reveal"><div class="icon">🔑</div><h3>Houses for Rent</h3><p>Houses available on rent inside DHA Bahawalpur, matched to your family&rsquo;s needs and your budget.</p></div>
+      <div class="svc reveal"><div class="icon">🏗️</div><h3>Construction &amp; Development</h3><p>Build your dream home on your DHA plot &mdash; construction and development guidance from planning to possession.</p></div>
+      <div class="svc reveal"><div class="icon">📈</div><h3>Investment Guidance</h3><p>Where to invest in DHA Bahawalpur today for the best return tomorrow &mdash; honest advice on sectors, files and timing.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="featured" id="properties">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="kicker">Featured Properties</span>
+      <h2 class="sec-title">Prime Opportunities in DHA Bahawalpur</h2>
+      <p class="sec-sub">Hand-picked, verified listings from Iconic Real Estate &mdash; prime locations, clear files, fair prices.</p>
+    </div>
+
+    <div class="feat-card reveal">
+      <div class="feat-img"><span class="feat-tag">★ Featured Listing</span></div>
+      <div class="feat-body">
+        <h3>Prime Plot &mdash; Model Sector A, DHA Bahawalpur</h3>
+        <div class="feat-price">Price on Call</div>
+        <p>A prime-location plot in Model Sector A &mdash; one of the most developed areas of DHA Bahawalpur, near the Theme Park and Takmeel Square. A perfect opportunity to secure a valuable investment or build your dream home.</p>
+        <div class="feat-facts">
+          <span>☀️ South Facing</span><span>📍 Model Sector A</span><span>🎢 Near Theme Park</span><span>🏙️ Near Takmeel Square</span><span>✅ Verified</span>
+        </div>
+        <a class="btn btn-gold" href="https://wa.me/923023556611?text=Assalam-o-Alaikum%2C%20I%20want%20details%20of%20the%20prime%20plot%20in%20Model%20Sector%20A%2C%20DHA%20Bahawalpur." target="_blank" rel="noopener">Ask About This Plot →</a>
+      </div>
+    </div>
+
+    <div class="feat-card reveal">
+      <div class="feat-img villa"><span class="feat-tag">★ Premium Living</span></div>
+      <div class="feat-body">
+        <h3>Defence Gardenia &mdash; DHA Bahawalpur</h3>
+        <div class="feat-price">From Rs 21M</div>
+        <p>Premium living, modern architecture and a lifestyle designed for comfort and luxury at Defence Gardenia, DHA Bahawalpur. A secure community with beautiful surroundings &mdash; ideal for your family.</p>
+        <div class="feat-facts">
+          <span>🏡 Premium Living</span><span>🛡️ Secure Community</span><span>🌳 Beautiful Parks</span><span>💎 Luxury Lifestyle</span>
+        </div>
+        <a class="btn btn-gold" href="https://wa.me/923023556611?text=Assalam-o-Alaikum%2C%20I%20want%20details%20of%20Defence%20Gardenia%2C%20DHA%20Bahawalpur." target="_blank" rel="noopener">Ask About Defence Gardenia →</a>
+      </div>
+    </div>
+
+    <div class="mini-cards">
+      <div class="mini reveal">
+        <div class="thumb plots"></div>
+        <div class="body"><h3>Prime Plot near Takmeel Square</h3><p>On a 60-feet road, walking distance to Takmeel Square, Glow Park and the Main Theme Park &mdash; with sector shops and parks nearby.</p><span class="price">Price on Call →</span></div>
+      </div>
+      <div class="mini reveal">
+        <div class="thumb houses"></div>
+        <div class="body"><h3>Houses for Sale &amp; Rent</h3><p>Ready houses across DHA Bahawalpur for families &mdash; buy or rent, with honest rates and verified documentation.</p><span class="price">Price on Call →</span></div>
+      </div>
+      <div class="mini reveal">
+        <div class="thumb commercial"></div>
+        <div class="body"><h3>Commercial Plots &amp; Shops</h3><p>Commercial opportunities on main roads and near Takmeel Square &mdash; for business owners and investors.</p><span class="price">Price on Call →</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="dha" id="dha">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="kicker">Why DHA Bahawalpur</span>
+      <h2 class="sec-title">South Punjab&rsquo;s Most Trusted Address</h2>
+      <p class="sec-sub">DHA Bahawalpur is a modern, secure, fully-planned community on the Southern Bypass &mdash; already home to thousands of families.</p>
+    </div>
+    <div class="dha-grid">
+      <div class="dha-copy reveal">
+        <p>DHA Bahawalpur is the premier residential landmark of South Punjab, developed by the Defence Housing Authority. With 10 sectors, modern infrastructure and complete amenities, it has moved from a promising investment into a thriving, liveable community &mdash; over 2,000 residents have already moved in.</p>
+        <div class="dha-facts">
+          <div class="fact"><span class="tick">✓</span><span><b>Prime location</b> &mdash; Southern Bypass, about 5 minutes from Bahawalpur Airport and easy access to the city, motorway and Cantt.</span></div>
+          <div class="fact"><span class="tick">✓</span><span><b>Takmeel Square</b> &mdash; a 14-acre shopping and entertainment destination at the heart of DHA Bahawalpur.</span></div>
+          <div class="fact"><span class="tick">✓</span><span><b>Complete lifestyle</b> &mdash; secure community, beautiful parks, theme park, sector shops, schools and health facilities.</span></div>
+          <div class="fact"><span class="tick">✓</span><span><b>Legally secure</b> &mdash; a DHA project with clear files, transparent transfers and verified documentation.</span></div>
+        </div>
+      </div>
+      <div class="reveal">
+        <table class="size-table">
+          <thead>
+            <tr><th>Property Type</th><th>Available Sizes</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Residential Plots</td><td>5, 8, 10 Marla &bull; 1, 2 Kanal</td></tr>
+            <tr><td>Commercial Plots</td><td>2, 4, 5, 8 Marla</td></tr>
+            <tr><td>Villas</td><td>6, 9, 12 Marla</td></tr>
+            <tr><td>Farmhouses</td><td>4, 8 Kanal</td></tr>
+          </tbody>
+        </table>
+        <p class="size-note">Plot sizes as per DHA Bahawalpur&rsquo;s master plan. For current availability and rates in any sector, message us on WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="kicker" style="color: var(--gold-light);">Why Iconic Real Estate</span>
+      <h2 class="sec-title">Your Trusted Real Estate Partner</h2>
+      <p class="sec-sub">Property is a lifetime decision. We treat it that way &mdash; with honesty, DHA expertise and complete transparency.</p>
+    </div>
+    <div class="why-grid">
+      <div class="why-item reveal"><span class="num">01</span><h3>Authorized Dealer</h3><p>Official Registered Sales Partner of DHA Bahawalpur &mdash; Authorized Dealer, Registration No. 246.</p></div>
+      <div class="why-item reveal"><span class="num">02</span><h3>DHA Expertise</h3><p>We know every sector, street and rate of DHA Bahawalpur &mdash; so you never overpay, and never miss the right plot.</p></div>
+      <div class="why-item reveal"><span class="num">03</span><h3>Honest Dealing</h3><p>No hidden charges, no fake listings. What we show you is what you get &mdash; verified before the deal.</p></div>
+      <div class="why-item reveal"><span class="num">04</span><h3>Complete Documentation</h3><p>Full help with files, registry and transfer &mdash; everything checked and verified, so your investment is safe.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="process">
+  <div class="wrap">
+    <div class="center reveal">
+      <span class="kicker">How It Works</span>
+      <h2 class="sec-title">Your DHA Deal in Three Simple Steps</h2>
+    </div>
+    <div class="steps">
+      <div class="step reveal"><div class="step-no">1</div><h3>Tell Us What You Need</h3><p>Message or call us on WhatsApp &mdash; plot, house, villa or commercial &mdash; and tell us your budget.</p></div>
+      <div class="step reveal"><div class="step-no">2</div><h3>Visit &amp; Verify</h3><p>We show you genuine options with clear files and honest rates. Visit the site, check everything, and decide at your pace.</p></div>
+      <div class="step reveal"><div class="step-no">3</div><h3>Deal Done</h3><p>We handle the documentation and registry support, so your DHA deal closes smoothly and safely.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div class="contact-card reveal">
+      <div>
+        <h2>Looking to Buy, Sell or Invest in <em>DHA Bahawalpur?</em></h2>
+        <p>Message us now on WhatsApp. Tell us what you are looking for, and we will send you the best available options today &mdash; with honest rates and complete details. Or visit our office on Yazman Road, Bahawalpur.</p>
+      </div>
+      <div class="contact-actions">
+        <a class="btn btn-gold" href="https://wa.me/923023556611?text=Assalam-o-Alaikum%2C%20I%20want%20to%20know%20about%20a%20property%20in%20DHA%20Bahawalpur." target="_blank" rel="noopener">💬 WhatsApp 0302-3556611</a>
+        <a class="btn btn-ghost" href="tel:+923023556611">📞 Call 0302-3556611</a>
+      </div>
+    </div>
+    <p class="contact-line">📍 Office: <b>Office No. 36, Ehsan Commercial Center, Yazman Road, Bahawalpur</b> &nbsp;•&nbsp; 👤 CEO: <b>Muhammad Junaid Khan</b> &nbsp;•&nbsp; 🕒 Open: Monday – Saturday, 9 AM – 8 PM</p>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span><b>Iconic Real Estate</b> &nbsp;•&nbsp; DHA Bahawalpur &bull; Reg. No. 246</span>
+    <span>Plots &bull; Houses &bull; Villas &bull; Commercial &bull; Rentals</span>
+    <span>📞 0302-3556611</span>
+  </div>
+</footer>
+
+<a class="wa-float" href="https://wa.me/923023556611?text=Assalam-o-Alaikum%2C%20I%20want%20to%20know%20about%20a%20property%20in%20DHA%20Bahawalpur." target="_blank" rel="noopener" aria-label="WhatsApp">
+  <svg viewBox="0 0 32 32"><path d="M16 3C9.4 3 4 8.4 4 15c0 2.4.7 4.6 2 6.5L4 29l7.7-2c1.8.9 3.9 1.5 6.3 1.5 6.6 0 12-5.4 12-12S22.6 3 16 3zm0 22.2c-2 0-3.9-.5-5.5-1.5l-.4-.2-4.6 1.2 1.2-4.5-.3-.4C5.6 18.1 5 16.6 5 15 5 8.9 9.9 4.8 16 4.8S27 8.9 27 15 22.1 25.2 16 25.2zm6.3-7.6c-.3-.2-2-1-2.3-1.1-.3-.1-.5-.2-.8.2-.2.3-.9 1.1-1.1 1.3-.2.2-.4.2-.8.1-.3-.2-1.5-.6-2.8-1.8-1-1-1.7-2.1-1.9-2.5-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6-.1-.2-.8-1.9-1.1-2.6-.3-.7-.6-.6-.8-.6h-.7c-.2 0-.6.1-.9.4-.3.3-1.1 1.1-1.1 2.7s1.1 3.1 1.3 3.3c.2.2 2.2 3.4 5.4 4.8.8.3 1.4.5 1.8.7.8.2 1.5.2 2 .1.6-.1 2-.8 2.2-1.6.3-.8.3-1.4.2-1.6-.1-.1-.3-.2-.7-.4z"/></svg>
+</a>
+
+<script>
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+</script>
+</body>
+</html>
